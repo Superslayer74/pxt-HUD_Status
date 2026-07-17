@@ -1,0 +1,14 @@
+{
+  "name": "HUD_Status",
+  "description": "Custom HUD blocks for health and stamina in raycasting mode",
+  "dependencies": {
+    "core": "*",
+    "status-bar": "github:microsoft/pxt-status-bar"
+  },
+  "files": [
+    "main.ts"
+  ],
+  "testFiles": [],
+  "supportedTargets": ["arcade"],
+  "license": "MIT"
+}
